@@ -15,7 +15,7 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
 </head>
 <body>
 <p class="pv-note">검토용 시안 · 라이브 미반영 · ElixirX Derma Pen™ 상세 v6 (HTML 텍스트 + 순수 사진)</p>
-<!-- ElixirX Derma Pen™ 상세 v6 시안 (HTML 텍스트 + 순수 사진) · Cafe24 상세설명 삽입용 · script 없음 -->
+<!-- ElixirX Derma Pen™ 상세 v6.1 시안 (HTML 텍스트 + 순수 사진) · Cafe24 상세설명 삽입용 · script 없음 -->
 <style>
 /* ElixirX Derma Pen™ 상세 v6 — HTML 텍스트 + 순수 사진. 모든 규칙은 .elx-dp 하위로 한정 (전역 리셋 없음) */
 .elx-dp,.elx-dp *,.elx-dp *::before,.elx-dp *::after{box-sizing:border-box}
@@ -369,31 +369,37 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
 .elx-dp .steps img{object-position:center 40%}
 .elx-dp .mo-br{display:none}
 @media (max-width:768px){.elx-dp .mo-br{display:inline}}
+
+/* ===== v6.1 배너 · 도식 비주얼 ===== */
+.elx-dp .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.elx-dp .banner-sec{padding:0;margin:0}
+.elx-dp .banner{margin:0}
+.elx-dp .banner img{display:block;width:100%;height:auto}
+.elx-dp .vis{margin:28px 0 0}
+.elx-dp .vis img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.elx-dp .vis .v-mo{display:none}
+.elx-dp .vis-speed + .fine{margin-top:10px}
+.elx-dp .h3 + .vis{margin-top:18px}
+.elx-dp .carts{margin:28px 0 0}
+.elx-dp .carts figure{margin:0;min-width:0;background:#fff;border:1px solid var(--line)}
+.elx-dp .carts img{display:block;width:100%;height:auto;aspect-ratio:810/560;object-fit:cover}
+.elx-dp .carts figcaption{padding:10px 8px 12px;border-top:1px solid var(--line);text-align:center;font-family:'EB Garamond',Georgia,serif;font-size:19px;color:var(--accent)}
+.elx-dp .carts + .duo{margin-top:14px}
+.elx-dp .eb-banner{margin:0 0 36px}
+@media (max-width:768px){
+.elx-dp .vis .v-pc{display:none}
+.elx-dp .vis .v-mo{display:block}
+.elx-dp .vis{margin-top:24px}
+.elx-dp .eb-banner{margin-bottom:28px}
+.elx-dp .carts figcaption{font-size:17px}
+}
 </style>
 <div class="elx-dp">
 
 <!-- 01 HERO -->
-<section class="hero hero-pad" data-sec="01_hero">
-  <p class="brand">ELIXIR X</p>
-  <h2 class="name">Derma Pen<sup>™</sup></h2>
-  <p class="sub">Home-Care MTS</p>
-  <p class="kr">엘릭서엑스 더마 펜 무선 뷰티 디바이스</p>
-  <p class="copy">앰플의 효능을<br>극대화하는 더마펜</p>
-  <p class="desc">멸균 카트리지에 앰플을 직접 채우면,<br>0.25mm 채널링과 동시에 앰플이 자동 토출됩니다.</p>
-  <figure class="photo crop"><img src="images/02_pen_with_cap_closeup.jpg" alt="ElixirX Derma Pen™ 본체와 니들 카트리지 클로즈업" width="1200" height="1600"></figure>
-  <ul class="chips">
-    <li>0.25mm 고정</li><li>앰플 자동 토출</li><li>12Pin × Nano</li><li>무선 · 6단계 속도</li>
-  </ul>
-  <div class="hero-eb">
-    <p class="t">1차 얼리버드 50% OFF (~12/31) · 2차 25% OFF (1/1~1/8)</p>
-    <div class="prices">
-      <div><span class="k">본체 정가</span><span class="orig">160,000원</span></div>
-      <span class="arrow" aria-hidden="true">→</span>
-      <div><span class="k">1차</span><span class="now">80,000원</span></div>
-    </div>
-    <p class="n2">2차 얼리버드 120,000원 (1/1~1/8) · 1/9(토) 정가 전환</p>
-    <p class="ship">1/9(토) 또는 1/11(월) 결제순 순차 출고</p>
-  </div>
+<section class="banner-sec" data-sec="01_hero">
+  <h2 class="sr-only">ElixirX Derma Pen™ · Home-Care MTS</h2>
+  <figure class="banner"><img src="images/banner_hero.jpg?v=2" alt="ElixirX Derma Pen™ Home-Care MTS — 앰플의 효능을 극대화하는 더마펜. 멸균 카트리지에 앰플을 직접 채우면, 0.25mm 채널링과 동시에 앰플이 자동 토출됩니다. 0.25mm 고정 · 앰플 자동 토출 · 12Pin × Nano · 무선 · 6단계 속도. 1차 얼리버드 50% OFF (~12/31) · 2차 25% OFF (1/1~1/8), 본체 정가 160,000원 → 1차 80,000원. 2차 얼리버드 120,000원 (1/1~1/8) · 1/9(토) 정가 전환. 1/9(토) 또는 1/11(월) 결제순 순차 출고" width="1720" height="4364"></figure>
 </section>
 
 <!-- 02 EMPATHY -->
@@ -403,12 +409,12 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
   <p class="lead">코 옆 끼임, 볼의 들뜸, 거칠게 잡히는 결.<br>화장을 바꾸기 전에, 스킨케어 방법을 바꿔 보세요.</p>
   <div class="g2 pair">
     <figure>
-      <img src="images/skin_morning.jpg" alt="오전 9시, 촉촉하게 밀착된 피부 결" width="1024" height="1024" loading="lazy">
+      <img src="images/skin_morning.jpg?v=2" alt="오전 9시, 촉촉하게 밀착된 피부 결" width="1024" height="1024" loading="lazy">
       <p class="pt">AM 9:00</p><p class="ph">오전 9시 ·<br class="mo-br"> 촉촉하게 밀착</p>
       <p class="pd">방금 마친 메이크업,<br>피부 위에 고르게 앉은 결</p>
     </figure>
     <figure>
-      <img src="images/skin_afternoon.jpg" alt="오후 3시, 들뜨고 끼이는 피부 결" width="1024" height="1024" loading="lazy">
+      <img src="images/skin_afternoon.jpg?v=2" alt="오후 3시, 들뜨고 끼이는 피부 결" width="1024" height="1024" loading="lazy">
       <p class="pt">PM 3:00</p><p class="ph">오후 3시 ·<br class="mo-br"> 들뜨고 끼이는 결</p>
       <p class="pd">시간이 지날수록<br>건조하게 일어나 끼이는 화장</p>
     </figure>
@@ -440,7 +446,11 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
       </ul>
     </div>
   </div>
-  <figure class="photo crop"><img src="images/03_pen_with_filled_cartridge.jpg" alt="앰플을 채운 니들 카트리지를 결합한 ElixirX Derma Pen™" width="1200" height="1600" loading="lazy"></figure>
+  <figure class="vis">
+    <img class="v-pc" src="images/diagram_03_channeling.jpg?v=2" alt="덧바르기는 앰플이 피부 표면 위에 머물고, 0.25mm 채널링은 카트리지 속 앰플이 채널이 열리는 순간 자동 토출되는 구조 비교 도식" width="1720" height="1000" loading="lazy">
+    <img class="v-mo" src="images/diagram_03_channeling_mo.jpg?v=2" alt="덧바르기는 앰플이 피부 표면 위에 머물고, 0.25mm 채널링은 카트리지 속 앰플이 채널이 열리는 순간 자동 토출되는 구조 비교 도식" width="1800" height="4080" loading="lazy">
+  </figure>
+  <figure class="photo crop"><img src="images/03_pen_with_filled_cartridge.jpg?v=2" alt="앰플을 채운 니들 카트리지를 결합한 ElixirX Derma Pen™" width="1200" height="1600" loading="lazy"></figure>
 </section>
 
 <!-- 04 FIXED 0.25mm -->
@@ -448,6 +458,10 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
   <p class="eyebrow">Precision · 0.25mm Fixed</p>
   <h2 class="h2">0~몇 mm?<br>고르지 않아도 됩니다</h2>
   <p class="lead">ElixirX는 홈케어에 맞춘 0.25mm로 니들 길이(돌출)를 고정했습니다.<br>다이얼을 잘못 맞출 걱정 없이, 켜고 바로 시작하세요.</p>
+  <figure class="vis">
+    <img class="v-pc" src="images/diagram_04_depth.jpg?v=2" alt="ElixirX Derma Pen™은 니들 길이(돌출) 0.25mm로 표피 깊이에 고정, 깊이 조절형은 진피까지 과도하게 침투할 수 있는 예시 비교 도식" width="1720" height="980" loading="lazy">
+    <img class="v-mo" src="images/diagram_04_depth_mo.jpg?v=2" alt="ElixirX Derma Pen™은 니들 길이(돌출) 0.25mm로 표피 깊이에 고정, 깊이 조절형은 진피까지 과도하게 침투할 수 있는 예시 비교 도식" width="1800" height="4000" loading="lazy">
+  </figure>
   <table class="cmp">
     <colgroup><col class="c0"><col><col></colgroup>
     <thead><tr><th scope="col">항목</th><th scope="col">조절형 더마펜</th><th scope="col" class="hi-col">ElixirX Derma Pen<sup>™</sup></th></tr></thead>
@@ -466,7 +480,7 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
   <p class="eyebrow">Auto Ampoule Dispensing</p>
   <h2 class="h2">카트리지에 채우면,<br><span class="hl">앰플은 자동으로</span></h2>
   <p class="lead">앰플 용액을 카트리지에 직접 채워 넣으면, 작동과 동시에 피부 위로 앰플이 자동 토출됩니다. 손으로 따로 바르는 번거로움과 낭비를 줄인 설계입니다.</p>
-  <figure class="photo crop"><img src="images/03_pen_with_filled_cartridge.jpg" alt="앰플이 채워진 카트리지를 결합한 ElixirX Derma Pen™" width="1200" height="1600" loading="lazy"></figure>
+  <figure class="photo crop"><img src="images/03_pen_with_filled_cartridge.jpg?v=2" alt="앰플이 채워진 카트리지를 결합한 ElixirX Derma Pen™" width="1200" height="1600" loading="lazy"></figure>
   <p class="cap center">CellSignal™ 또는 Regenesis Max를 카트리지에 직접</p>
   <div class="rows">
     <div class="row"><span class="n">01</span><div><p class="rt">카트리지 앰플 자동 토출 시스템</p><p class="rd">카트리지 몸체에 앰플을 채우고 작동하면, 0.25mm 채널링과 동시에 앰플이 자동으로 토출됩니다. 앰플을 손에 덜어 따로 바를 필요가 없습니다.</p></div></div>
@@ -474,12 +488,11 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
     <div class="row"><span class="n">03</span><div><p class="rt">버튼 하나로 6단계 속도 변경</p><p class="rd">전원이 켜진 상태에서 전원/속도 버튼을 누를 때마다 속도가 한 단계씩 바뀝니다.</p></div></div>
     <div class="row"><span class="n">04</span><div><p class="rt">전용 어댑터 기본 포함</p><p class="rd">전용 어댑터가 기본 구성품으로 함께 제공됩니다. (출력 5.0V⎓1.0A)</p></div></div>
   </div>
-  <p class="sub-eyebrow">SPEED DISPLAY · 1 → 6</p>
   <h3 class="h3">깊이는 고정, 속도는 6단계로 내 감각대로</h3>
-  <ol class="speeds">
-    <li><b>1</b><span>1단계</span></li><li><b>2</b><span>2단계</span></li><li><b>3</b><span>3단계</span></li><li><b>4</b><span>4단계</span></li><li><b>5</b><span>5단계</span></li><li><b>6</b><span>6단계</span></li>
-  </ol>
-  <p class="fine">LED 디스플레이 속도 표시 1단계 → 6단계</p>
+  <figure class="vis vis-speed">
+    <img class="v-pc" src="images/visual_05_speed_display.jpg?v=2" alt="ElixirX Derma Pen™ 본체의 LED 디스플레이와 전원/속도 버튼, 1단계부터 6단계까지의 속도 표시" width="1720" height="860" loading="lazy">
+    <img class="v-mo" src="images/visual_05_speed_display_mo.jpg?v=2" alt="ElixirX Derma Pen™ 본체의 LED 디스플레이와 전원/속도 버튼, 1단계부터 6단계까지의 속도 표시" width="1170" height="1660" loading="lazy">
+  </figure>
 </section>
 
 <!-- 06 DUAL ROUTINE -->
@@ -487,6 +500,10 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
   <p class="eyebrow">12Pin × Nano · Dual Routine</p>
   <h2 class="h2">오늘 피부는<br>어느 쪽인가요?</h2>
   <p class="lead">집중 케어는 12Pin, 부담 없는 데일리는 Nano.<br>깊이가 아니라, 오늘의 컨디션으로 고르세요.</p>
+  <div class="g2 carts">
+    <figure><img src="images/cart_12pin.jpg?v=2" alt="ElixirX 니들 카트리지 12Pin" width="810" height="560" loading="lazy"><figcaption>12Pin 0.25mm</figcaption></figure>
+    <figure><img src="images/cart_nano.jpg?v=2" alt="ElixirX 니들 카트리지 Nano" width="810" height="560" loading="lazy"><figcaption>Nano</figcaption></figure>
+  </div>
   <div class="g2 duo">
     <div class="card hi">
       <div class="dh"><p class="tag">FOCUS DAY</p><p class="ct">12Pin 0.25mm</p></div>
@@ -509,8 +526,14 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
       </dl>
     </div>
   </div>
+  <p class="sub-eyebrow">NEEDLE TIP · 12PIN vs NANO</p>
+  <h3 class="h3">니들 팁 배열 비교</h3>
+  <figure class="vis">
+    <img class="v-pc" src="images/diagram_06_needle_array.jpg?v=2" alt="12Pin 팁의 12개 니들 배열과 Nano 팁의 미세 니들 배열을 정면·측면에서 비교한 확대 도식" width="1720" height="760" loading="lazy">
+    <img class="v-mo" src="images/diagram_06_needle_array_mo.jpg?v=2" alt="12Pin 팁의 12개 니들 배열과 Nano 팁의 미세 니들 배열을 정면·측면에서 비교한 확대 도식" width="1800" height="3120" loading="lazy">
+  </figure>
   <div class="split">
-    <figure><img src="images/04_cartridge_filled_nano.jpg" alt="앰플 용액이 채워진 Nano 니들 카트리지" width="1200" height="1600" loading="lazy"></figure>
+    <figure><img src="images/04_cartridge_filled_nano.jpg?v=2" alt="앰플 용액이 채워진 Nano 니들 카트리지" width="1200" height="1600" loading="lazy"></figure>
     <div>
       <p class="st">어떤 팁이든,<br>앰플은 카트리지에 직접</p>
       <p class="sd">12Pin이든 Nano든 새 카트리지에 CellSignal™ 또는 Regenesis Max 앰플 용액을 채워 사용합니다. 케어하는 동안 앰플이 자동으로 토출되어 낭비 없이 전달됩니다.</p>
@@ -542,16 +565,16 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
   <p class="eyebrow">Ampoule Synergy</p>
   <h2 class="h2">엔진이 좋다면,<br><span class="hl">연료도 최고여야 합니다</span></h2>
   <p class="lead">카트리지에 채우는 앰플까지 ElixirX로.<br>CellSignal™ 또는 Regenesis Max를 카트리지에 직접 넣으면, 0.25mm 채널링과 동시에 낭비 없이 자동 토출됩니다.</p>
-  <figure class="photo crop"><img src="images/05_filling_ampoule_hands_v2.jpg" alt="앰플 용액을 니들 카트리지에 직접 채워 넣는 모습" width="1200" height="1600" loading="lazy"></figure>
+  <figure class="photo crop"><img src="images/05_filling_ampoule_hands_v2.jpg?v=2" alt="앰플 용액을 니들 카트리지에 직접 채워 넣는 모습" width="1200" height="1600" loading="lazy"></figure>
   <div class="g2 prod">
     <div class="card">
-      <img src="images/cellsignal_thumb.jpg" alt="ElixirX CellSignal™ 공식 제품 이미지" width="1024" height="1024" loading="lazy">
+      <img src="images/cellsignal_thumb.jpg?v=2" alt="ElixirX CellSignal™ 공식 제품 이미지" width="1024" height="1024" loading="lazy">
       <p class="tag">01</p>
       <p class="pn">ElixirX CellSignal™</p>
       <p class="cd">와튼젤리 엑소좀 2제형 동결건조 앰플. 파우더와 솔루션을 쓰기 직전에 섞어 깨운 뒤, 카트리지에 채워 자동 토출로 전달합니다.</p>
     </div>
     <div class="card">
-      <img src="images/regenesis_max_thumb.jpg" alt="Regenesis Max 공식 제품 이미지" width="1024" height="1024" loading="lazy">
+      <img src="images/regenesis_max_thumb.jpg?v=2" alt="Regenesis Max 공식 제품 이미지" width="1024" height="1024" loading="lazy">
       <p class="tag">02</p>
       <p class="pn">Regenesis Max</p>
       <p class="cd">집중 케어가 필요한 날, 카트리지에 채워 자동 토출로 함께하는 ElixirX 앰플 케어.</p>
@@ -562,13 +585,13 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
   <div class="flow">
     <div class="f">
       <span class="fs">STEP 1</span>
-      <div class="imgs"><img src="images/cellsignal_thumb.jpg" alt="CellSignal™" width="1024" height="1024" loading="lazy"><img src="images/regenesis_max_thumb.jpg" alt="Regenesis Max" width="1024" height="1024" loading="lazy"></div>
+      <div class="imgs"><img src="images/cellsignal_thumb.jpg?v=2" alt="CellSignal™" width="1024" height="1024" loading="lazy"><img src="images/regenesis_max_thumb.jpg?v=2" alt="Regenesis Max" width="1024" height="1024" loading="lazy"></div>
       <p class="ft">CellSignal™ 또는<br>Regenesis Max<br>카트리지 주입</p>
     </div>
     <div class="ar" aria-hidden="true">›</div>
     <div class="f hi">
       <span class="fs">STEP 2</span>
-      <img class="pen" src="images/pen_vertical.jpg" alt="ElixirX Derma Pen™ 본체" width="249" height="1493" loading="lazy">
+      <img class="pen" src="images/pen_vertical.jpg?v=2" alt="ElixirX Derma Pen™ 본체" width="249" height="1493" loading="lazy">
       <p class="ft">0.25mm 채널링과<br>동시에<br>앰플 자동 토출</p>
     </div>
     <div class="ar" aria-hidden="true">›</div>
@@ -611,10 +634,10 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
   <h2 class="h2">채우고, 끼우고,<br>움직이면 자동 토출</h2>
   <p class="lead">세안하고, 카트리지에 앰플을 채우고,<br>장착한 뒤 피부 결을 따라 움직이면 끝.</p>
   <ol class="steps">
-    <li><img src="images/howto_cleanse.jpg" alt="미온수로 세안하는 모습" width="1024" height="1024" loading="lazy"><span class="sn">01</span><p class="stt">세안하기</p><p class="sd">미온수로 깨끗이 세안 후 물기를 닦아 줍니다.</p></li>
-    <li><img src="images/05_filling_ampoule_hands_v2.jpg" alt="카트리지에 앰플 용액을 채우는 모습" width="1200" height="1600" loading="lazy"><span class="sn">02</span><p class="stt">카트리지에<br>앰플 용액 채우기</p><p class="sd">CellSignal™ 또는 Regenesis Max 앰플 용액을 새 멸균 카트리지에 직접 채워 넣습니다.</p></li>
-    <li><img src="images/03_pen_with_filled_cartridge.jpg" alt="앰플을 채운 카트리지를 본체에 결합한 모습" width="1200" height="1600" loading="lazy"><span class="sn">03</span><p class="stt">본체에<br>카트리지 장착</p><p class="sd">앰플을 채운 카트리지를 본체에 단단히 결합합니다.</p></li>
-    <li><img src="images/01_model_face_usage_v2.jpg" alt="ElixirX Derma Pen™을 얼굴에 사용하는 모델" width="1200" height="1600" loading="lazy"><span class="sn">04</span><p class="stt">속도 선택 후<br>부드럽게 이동 (자동 토출)</p><p class="sd">전원과 6단계 속도를 선택한 뒤 피부 결을 따라 이동하면 0.25mm 채널링과 동시에 앰플이 자동 토출됩니다.</p></li>
+    <li><img src="images/howto_cleanse.jpg?v=2" alt="미온수로 세안하는 모습" width="1024" height="1024" loading="lazy"><span class="sn">01</span><p class="stt">세안하기</p><p class="sd">미온수로 깨끗이 세안 후 물기를 닦아 줍니다.</p></li>
+    <li><img src="images/05_filling_ampoule_hands_v2.jpg?v=2" alt="카트리지에 앰플 용액을 채우는 모습" width="1200" height="1600" loading="lazy"><span class="sn">02</span><p class="stt">카트리지에<br>앰플 용액 채우기</p><p class="sd">CellSignal™ 또는 Regenesis Max 앰플 용액을 새 멸균 카트리지에 직접 채워 넣습니다.</p></li>
+    <li><img src="images/03_pen_with_filled_cartridge.jpg?v=2" alt="앰플을 채운 카트리지를 본체에 결합한 모습" width="1200" height="1600" loading="lazy"><span class="sn">03</span><p class="stt">본체에<br>카트리지 장착</p><p class="sd">앰플을 채운 카트리지를 본체에 단단히 결합합니다.</p></li>
+    <li><img src="images/01_model_face_usage_v2.jpg?v=2" alt="ElixirX Derma Pen™을 얼굴에 사용하는 모델" width="1200" height="1600" loading="lazy"><span class="sn">04</span><p class="stt">속도 선택 후<br>부드럽게 이동 (자동 토출)</p><p class="sd">전원과 6단계 속도를 선택한 뒤 피부 결을 따라 이동하면 0.25mm 채널링과 동시에 앰플이 자동 토출됩니다.</p></li>
   </ol>
   <p class="note"><b>✓</b>사용 후에는 팁을 분리해 폐기하고, 본체 표면을 깨끗이 닦아 보관하세요. 에센스가 역류하지 않도록 펜을 거꾸로 들지 마세요.</p>
   <p class="fine">※ 사용 이미지는 이해를 돕기 위한 연출 이미지입니다. 자세한 사용법은 사용설명서를 따라 주세요.</p>
@@ -625,7 +648,7 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
   <p class="eyebrow">In the Box</p>
   <h2 class="h2">구성품 안내</h2>
   <div class="box">
-    <figure><img src="images/pen_vertical.jpg" alt="ElixirX Derma Pen™ 본체 (핸드피스)" width="249" height="1493" loading="lazy"></figure>
+    <figure><img src="images/pen_vertical.jpg?v=2" alt="ElixirX Derma Pen™ 본체 (핸드피스)" width="249" height="1493" loading="lazy"></figure>
     <ul>
       <li><span>본체 (핸드피스)</span><span>1개</span></li>
       <li><span>5.0V⎓1.0A 어댑터</span><span>1개</span></li>
@@ -683,6 +706,7 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
 
 <!-- 12 EARLY BIRD -->
 <section class="sec alt" data-sec="12_earlybird">
+  <figure class="banner eb-banner"><img src="images/banner_earlybird.jpg?v=2" alt="1차 슈퍼 얼리버드 50% OFF · 2026. 12. 23 (수) — 12. 31 (목)" width="1720" height="760" loading="lazy"></figure>
   <p class="eyebrow">Early Bird · Event Schedule</p>
   <h2 class="h2">2차 본체 가격보다 싼<br><span class="hl">1차 주력 세트</span></h2>
   <p class="lead">차수별 혜택이 순차 종료됩니다.<br>1차 얼리버드 기간에 가장 합리적인 조건으로 시작하세요.</p>
@@ -750,11 +774,8 @@ body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
 </section>
 
 <!-- 13 CLOSING -->
-<section class="closing" data-sec="13_closing">
-  <p class="slogan">From Origin Cell to Your Skin.</p>
-  <p class="ck">피부의 시작점에서,<br>당신의 피부까지</p>
-  <figure class="photo"><img src="images/01_model_face_usage_v2.jpg" alt="ElixirX Derma Pen™을 사용하는 모델" width="1200" height="1600" loading="lazy"></figure>
-  <p class="cn">ElixirX Derma Pen™<small>ElixirX · (주)더청담</small></p>
+<section class="banner-sec" data-sec="13_closing">
+  <figure class="banner"><img src="images/banner_closing.jpg?v=2" alt="From Origin Cell to Your Skin. 피부의 시작점에서, 당신의 피부까지 — ElixirX Derma Pen™을 사용하는 모델. ElixirX Derma Pen™ · ElixirX · (주)더청담" width="1720" height="3150" loading="lazy"></figure>
 </section>
 
 </div>
